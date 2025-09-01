@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Сходинки до кодуваннячка</title>
+    </head>
+<body>
+    <header>
+<h1>міні-ігри!</h1>
+</header>
+<nav>
+    <a href="gamemain.html">Головна</a>
+    <a href="minigame.html">Міні-гра</a>
+</nav>
+<section>
+    <h2>Вгадай число</h2>
+    <p>Я загадала число від 1 до 100. Спробуйте вгадати його^^</p>
+    let secret = Math.floor(Math.random() * 100) + 1;
+    let guess = document.getElementByld("guessInput").value;
+    if (guess > secret) { console.log("Менше");}
+    document.getElementByld("result").innerText = "Більше";
+    </section>
+    <section>
+        <h2>Міні-лабіринт</h2>
+        <p>Ви в лабіринті</p>
+        document.addEventListener("keydown", e => { console.log(e.key); });
+        player.style.top = "40px";
+        let y = parseInt(player.style.top);
+        let rect = player.getBoundingClientRect();
+    </section>

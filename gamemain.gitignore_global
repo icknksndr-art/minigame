@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Сходинки до кодуваннячка</title>
+    </head>
+<body>
+    <header>
+<h1>Велком ту май сайт!</h1>
+</header>
+<nav>
+    <a href="gamemain.html">Головна</a>
+    <a href="minigame.html">Міні-гра</a>
+</nav>
+<section>
+<h2>Головна</h2>
+<p>Пограйте в мої <b>міні-ігри</b> <strong>(ну будь ласка)</strong></p>
+<img src="c:\Users\Sasha\Desktop\image\7b6a11524d2c4b4f71cdf06b1e94ac16.jpg" alt="Це я прошу вас пограти в мої нещасні ігри" weidth="600" height="600">
+</section>
+<section>
+    <img scr="c:\Users\Sasha\Desktop\image\3a01458115c8f59bdb2cf539f2db8eb3.jpg" alt="Лабубу фонк завантажити безкоштовно онлайн без реєстрації" weidth="600" height="600">
+    <q>Ти шо, тура? Нашо ти розказала Ані про те шо я не вмію читати. І взагалі, я твоїй мамі сказала що ти матюкаєшся, ну про ті матюки: пофіг, всерівно, блін ітп. Ну короче, тобі влетить тура.</q>
+</section>
+<section>
+    <img scr="c:\Users\Sasha\Desktop\image\bbce3c4e29bc6a6e4bebb29debe884c6.jpg" alt="Він випадково випав з реальності і тільки може існувати в віртуальній реальності :(" weidth="600" height="600">
+    <h3>Список продуктів</h3>
+    <ul>
+        <li>Батон</li>
+        <li>Молоко 2,5% жиру</li>
+        <li>Сметана</li>
+        <li>Вода негазована 4 літри</li>
+        <li>Чипси з паприкою (якщо грошей вистачить)</li>
+    </ul>
+</section>
+<section>
+    <img scr="c:\Users\Sasha\Desktop\image\40acf6cfaa0b17dbd439f0955b56937d.jpg" alt="Він просто пікмі. Не бульте його :<" weidth="600" height="600">
+    <h4>Мої улюблені ігри  (не попорядку)</h4>
+    <ol>
+        <li>deltarune</li>
+        <li>Omori</li>
+        <li>One Shot</li>
+        <li>In Stars And Time</li>
+        <li>Pocket Mirror</li>                
+    </ol>
+</section>
+<section>
+    <h5>Шугар - Олег</h5>
+    <img scr="c:\Users\Sasha\Desktop\image\e03d99d55a5e9440b7cc0ee7df55be0f.jpg" alt="На цьому фото не Шугар (можливо)" weidth="600" height="600">
+<video controls width="600">
+    <source src="c:\Users\Sasha\Desktop\image\Шугар - Олєг.mp4" type="video/mp4">
+</video>
+</section>
+<section>
+    <h6>Маша Кондратенко - ВАНЬКА-ВСТАНЬКА</h6>
+    <img scr="c:\Users\Sasha\Desktop\image\bd1a4ae72fb36b95163aedebdfc08268.jpg" alt="На цьому фото не Маша Кондратенко (можливо)" weidth="600" height="600">
+<audio controls>
+    <source src="c:\Users\Sasha\Desktop\image\МАША_КОНДРАТЕНКО_ВАНЬКА_ВСТАНЬКА_OFFICIAL_VIDEO_2022.m4a" type="audio/mpeg">
+</audio>
+</section>
+<iframe src="https://youtu.be/BEg5TslSSIM?si=cU4SbZDQ59JZEmdo" width="560" height="315" frameborder="0" allowfullscreen></iframe>
